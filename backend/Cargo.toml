@@ -1,0 +1,23 @@
+[package]
+name = "nexus_wms_backend"
+version = "1.1.0"
+edition = "2021"
+description = "Multi-Location & Warehouse Management System (WMS) built with Rust, Axum, SQLx (PostgreSQL NexusWMS), and Redis"
+
+[dependencies]
+axum = { version = "0.7", features = ["macros"] }
+tokio = { version = "1.40", features = ["full"] }
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "uuid", "chrono", "rust_decimal", "macros"] }
+redis = { version = "0.27", features = ["tokio-comp", "connection-manager"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.10", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+tower = { version = "0.5", features = ["limit", "load-shed"] }
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+dotenvy = "0.15"
+thiserror = "1.0"
+rust_decimal = { version = "1.36", features = ["serde-float"] }
+rand = "0.8"

@@ -1,0 +1,6 @@
+{
+  "name": "NexusWMS: Multi-Location Warehouse Management System",
+  "description": "Enterprise Multi-Location WMS featuring inter-warehouse stock transfers, bin/rack/shelf slotting, safety stock alerts, and a race-condition-safe checkout reservation engine powered by NestJS, TypeORM, and Redis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
